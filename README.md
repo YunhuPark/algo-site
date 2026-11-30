@@ -5,7 +5,7 @@ Algo Pipeline의 현재 품질 강화 상태를 과장 없이 보여주는 포�
 이 사이트는 더 이상 “매일 자동 업로드 중인 서비스”를 주장하지 않습니다. 현재 `algo-pipeline`의 품질 강화 브랜치는 외부 Meta/Instagram 게시를 차단한 **Dry-run** 상태이며, 이 웹사이트는 그 검증 결과와 시스템 경계를 설명합니다.
 
 <p align="center">
-  <img src="docs/demo.gif" alt="Algo Reliability Console 데모 — 검증 지표, Collect·Generate·Verify·Operate 흐름, 검증 로그" width="800">
+  <img src="docs/demo.gif" alt="Algo Reliability Console 데모 — 검증 지표, 시스템 흐름, Deterministic Gate, /dashboard 검증 로그" width="960">
 </p>
 
 <p align="center"><sub>홈의 검증 지표와 시스템 흐름을 지나 <code>/dashboard</code>의 검증 로그까지 (실제 배포 화면)</sub></p>
