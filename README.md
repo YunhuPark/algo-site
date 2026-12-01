@@ -8,7 +8,7 @@ Algo Pipeline의 현재 품질 강화 상태를 과장 없이 보여주는 포�
   <img src="docs/demo.gif" alt="Algo Reliability Console 데모 — 검증 지표, SYSTEM FLOW, /dashboard 검증 로그" width="960">
 </p>
 
-<p align="center"><sub>1/3 검증 지표(104 테스트·DB 변경 0건) → 2/3 SYSTEM FLOW(Collect→Generate→Verify→Operate) → 3/3 <code>/dashboard</code> 검증 로그 (실제 배포 화면)</sub></p>
+<p align="center"><sub>1/3 검증 지표(104 테스트·DB 변경 0건) → 2/3 SYSTEM FLOW(Collect→Generate→Verify→Operate) → 3/3 <code>/dashboard</code> 검증 로그 (실제 배포 화면 · 약 28초 · 1012×569)</sub></p>
 
 ## What this site shows
 
