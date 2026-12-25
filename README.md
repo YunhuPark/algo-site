@@ -20,9 +20,9 @@ https://github.com/user-attachments/assets/e4b488aa-387b-469e-a322-fd26dc6d2dc7
 ## Source of truth
 
 - Pipeline repository: https://github.com/YunhuPark/algo-pipeline
-- Hardening PR: https://github.com/YunhuPark/algo-pipeline/pull/1
+- Hardening PR: https://github.com/YunhuPark/algo-pipeline/pull/1 (merged into `main` on 2026-09-02)
 
-The hardening PR is still a Draft PR. Scheduler reactivation and real external publishing require separate validation.
+The figures on the site, including the 104 tests, are a snapshot from before that merge; the pipeline repository has more tests now. Scheduler reactivation and real external publishing still require separate validation.
 
 ## Stack
 
